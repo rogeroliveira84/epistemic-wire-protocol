@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails & temporary system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Build artifacts (C / C++)
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.out
+*.exe
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
